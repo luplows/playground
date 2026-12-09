@@ -1,7 +1,8 @@
 # Review Checklist
 
 The checklist a pull request is reviewed against. A section applies when its
-`Applies when:` line says so, and a section without one always applies.
+`Applies when:` line says so, and a section without one always applies. This
+scratch project uses steward's example as it is.
 
 <!-- Your project's own sections go below the ones here, each a "## " heading,
      then one "Applies when:" line in plain words (leave it out for a section

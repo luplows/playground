@@ -3,7 +3,11 @@
   "setup": null,
   "landWhen": "all-checks",
   "land": true,
-  "unitLinks": ["file", "issue"],
+  "unitLinks": [
+    "file",
+    "issue"
+  ],
   "rulesFile": "REVIEW.md",
-  "inspectAfterHours": 24
+  "inspectAfterHours": 24,
+  "notAStewardKey": "kept for the 0.4.0 walkthrough"
 }
