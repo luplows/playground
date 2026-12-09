@@ -45,4 +45,4 @@ jobs:
       - name: Inspect
         env:
           GH_TOKEN: ${{ github.token }}
-        run: npx --yes --package=github:luplows/steward#357f339958dcceb4816dfde9d7c3740de48cbc0b steward inspect
+        run: npx --yes --package=github:luplows/steward#v0.4.0 steward inspect
