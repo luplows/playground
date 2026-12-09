@@ -2,4 +2,4 @@
 
 A scratch repository for steward's release review walkthrough.
 
-This repository is a scratch project for trying steward.
+It is reset before each round of the walkthrough, so nothing in it is kept.
